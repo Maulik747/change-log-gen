@@ -1,0 +1,1 @@
+The idea of this project is to use generative AI to help developers/clients get change logs automatically. The change logs should be user friendly, and easy to read for the users. The users should easily infer what changes has happened, and how it changes the UX.
